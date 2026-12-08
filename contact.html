@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & FAQs | Immaculate Babies</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h1 class="section-title">Contact & Customer Support</h1>
+          <p class="section-subtitle">Have a question about sizing, bulk school orders, or delivery? We are here to help.</p>
+        </div>
+      </div>
+
+      <div class="pdp-grid">
+        <!-- Contact Form -->
+        <div class="card-box">
+          <h3 style="margin-bottom:1.25rem;">Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" required placeholder="Full name">
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Topic</label>
+              <select id="contactSubject" class="form-control">
+                <option>Order & Delivery Inquiry</option>
+                <option>Product Sizing Advice</option>
+                <option>Gift Registry & Baby Shower Bundle</option>
+                <option>Returns & Exchanges</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMsg">Message</label>
+              <textarea id="contactMsg" rows="4" required placeholder="How can we assist you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Store Info & FAQs -->
+        <div>
+          <div class="card-box" style="margin-bottom:1.75rem;">
+            <h3 style="margin-bottom:1rem;">Flagship Showroom & Hours</h3>
+            <ul style="display:grid; gap:0.65rem; color:var(--text-secondary); font-size:0.95rem;">
+              <li><strong>Address:</strong> 14 Admiralty Way, Lekki Phase 1, Lagos, Nigeria</li>
+              <li><strong>Phone / WhatsApp:</strong> +234 (0) 800 466 2285</li>
+              <li><strong>Email:</strong> hello@immaculatebabies.ng</li>
+              <li><strong>Business Hours:</strong> Monday – Saturday (9:00 AM – 7:00 PM)</li>
+              <li><strong>Socials:</strong> Instagram @immaculatebabies.ng • Facebook /ImmaculateBabiesNG</li>
+            </ul>
+          </div>
+
+          <div class="card-box" id="faqAccordion">
+            <h3 style="margin-bottom:0.75rem;">Frequently Asked Questions</h3>
+            <div class="faq-item open">
+              <button class="faq-question">How long does delivery take across Nigeria? <span>+</span></button>
+              <div class="faq-answer">Lagos orders arrive within 24 hours. Abuja, Port Harcourt, and other states take 2–3 working days via trusted courier partners.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">How do I qualify for free delivery? <span>+</span></button>
+              <div class="faq-answer">Any order totaling ₦50,000 or above automatically receives free nationwide delivery at checkout.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Can I exchange baby or kids clothes if the size doesn't fit? <span>+</span></button>
+              <div class="faq-answer">Yes! Unworn items with original tags can be exchanged within 7 days of delivery for another size or store credit.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

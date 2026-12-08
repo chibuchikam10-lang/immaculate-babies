@@ -1,0 +1,338 @@
+Create a professional, modern, fully responsive e-commerce website called “Immaculate Babies” using only HTML5, CSS3, and vanilla JavaScript. The website should look like a real, trustworthy online store and work smoothly on desktop, tablet, and mobile devices.
+
+1. Brand & Store
+Store name: Immaculate Babies
+The store sells:
+
+Baby products and accessories
+Bags
+Watches
+Mats and rugs
+Clothes for babies, children, teenagers, and adults
+Fashion accessories and related products
+Create a warm, elegant, family-friendly visual identity. Use a clean layout, attractive product cards, rounded corners, subtle shadows, smooth animations, and professional typography. The design should feel premium without being overly complicated.
+
+2. Website Pages
+Create the following pages/sections:
+Home Page
+
+Professional navigation bar
+Immaculate Babies logo/name
+Search bar
+Shopping cart icon with item counter
+Wishlist icon
+User/account icon
+Hero section with a high-quality fashion/baby-products background
+“Shop Now” and “Explore Collection” buttons
+Featured categories
+Best-selling products
+New arrivals
+Special offers/discount section
+Customer testimonials
+Newsletter subscription section
+Professional footer
+Shop Page
+Display all products in a responsive grid.
+Include:
+
+Product image
+Product name
+Category
+Price in Nigerian Naira (₦)
+Discounted price where applicable
+Rating
+Add to Cart button
+Wishlist button
+Quick View button
+Add filtering by:
+
+Category
+Price range
+Age group
+Size
+Color
+Availability
+Add sorting by:
+
+Price: Low to High
+Price: High to Low
+Newest
+Popularity
+Customer rating
+3. Product Categories
+Create attractive category cards for:
+Baby Collection
+
+Baby clothes
+Baby shoes
+Baby bags
+Baby accessories
+Baby blankets
+Feeding accessories
+Nursery items
+Fashion
+
+Men's clothing
+Women's clothing
+Children's clothing
+Teen clothing
+Shoes
+Fashion accessories
+Bags
+
+School bags
+Handbags
+Backpacks
+Travel bags
+Baby bags
+Watches
+
+Men's watches
+Women's watches
+Children's watches
+Mats
+
+Baby mats
+Play mats
+Floor mats
+Bedroom mats
+4. Product Details
+When a customer clicks a product, display a detailed product page containing:
+
+Large product image
+Thumbnail gallery
+Product name
+Price
+Discount information
+Star rating
+Product description
+Available sizes
+Available colors
+Quantity selector
+Add to Cart button
+Buy Now button
+Add to Wishlist button
+Product specifications
+Customer reviews
+Related products
+5. Shopping Cart
+Build a functional shopping cart using JavaScript.
+The cart should allow customers to:
+
+Add products
+Remove products
+Increase/decrease quantity
+See subtotal
+See delivery fee
+See total price
+Clear cart
+Continue shopping
+Proceed to checkout
+Store cart information in localStorage so that products remain in the cart after refreshing the page.
+
+6. Checkout
+Create a professional checkout page containing:
+Customer Information
+
+Full name
+Email
+Phone number
+Delivery Information
+
+Address
+City
+State
+Country
+Delivery instructions
+Order Summary
+
+Products
+Quantities
+Subtotal
+Delivery fee
+Total
+Include a clear “Place Order” button.
+For this frontend version, simulate order submission with JavaScript and display a professional confirmation message. Do not claim that real payments are processed unless a payment backend/API is actually connected.
+
+7. Search
+Create a functional JavaScript-powered product search.
+When the user searches for something such as:
+
+“baby dress”
+“watch”
+“school bag”
+“mat”
+show matching products dynamically.
+Include a message such as:
+“No products found. Try another search.”
+when there are no matches.
+
+8. Wishlist
+Create a functional wishlist system using JavaScript and localStorage.
+Customers should be able to:
+
+Add products to wishlist
+Remove products
+View wishlist
+Move products from wishlist to cart
+9. Responsive Design
+The website must be completely responsive.
+Desktop:
+
+Full navigation
+Multi-column product grids
+Large hero section
+Tablet:
+
+Adjusted grid
+Responsive navigation
+Mobile:
+
+Hamburger menu
+One or two-column product layout
+Touch-friendly buttons
+Responsive cart and checkout
+Properly sized images and typography
+10. JavaScript Features
+Use vanilla JavaScript to implement:
+
+Product rendering
+Search
+Category filtering
+Price filtering
+Sorting
+Shopping cart
+Wishlist
+Quantity controls
+Product quick view
+Product details
+localStorage
+Checkout form validation
+Mobile navigation
+Toast notifications
+Image gallery
+Product counters
+Dark/light mode if appropriate
+Smooth scrolling
+Back-to-top button
+11. Design
+Use a sophisticated color palette suitable for a family and fashion brand.
+Suggested colors:
+
+Soft cream/white backgrounds
+Elegant pink or rose accents
+Dark text
+Gold accents for premium elements
+Subtle neutral tones
+Do not make the website look childish. It should appeal to parents, young adults, teenagers, and adults.
+Use:
+
+Modern typography
+Consistent spacing
+Rounded cards
+Subtle hover effects
+Smooth transitions
+Professional icons
+Clean product photography
+Accessible contrast
+12. Product Data
+Create at least 30 realistic sample products across the different categories.
+Each product should have:
+
+{
+    id: 1,
+    name: "Premium Baby Outfit",
+    category: "Baby",
+    price: 25000,
+    oldPrice: 30000,
+    image: "image-url",
+    rating: 4.8,
+    sizes: ["0-3M", "3-6M", "6-12M"],
+    colors: ["Pink", "Blue"],
+    description: "Comfortable and stylish baby outfit..."
+}
+Use realistic Nigerian Naira prices and product information.
+
+13. Project Structure
+Organize the project professionally:
+
+immaculate-babies/
+│
+├── index.html
+├── shop.html
+├── product.html
+├── cart.html
+├── checkout.html
+├── wishlist.html
+├── about.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── products.js
+│   ├── app.js
+│   ├── cart.js
+│   └── checkout.js
+│
+└── images/
+    ├── babies/
+    ├── clothes/
+    ├── bags/
+    ├── watches/
+    └── mats/
+14. About Page
+Create an attractive “About Immaculate Babies” section explaining that the store provides quality products for babies, children, teenagers, and adults.
+Include:
+
+Store mission
+Store values
+Quality promise
+Customer satisfaction
+Why customers should shop with Immaculate Babies
+15. Contact Page
+Include:
+
+Contact form
+Phone number placeholder
+Email placeholder
+Store address placeholder
+Social media links
+Business hours
+FAQ section
+16. Professional Features
+Add:
+
+“SALE” badges
+“NEW” badges
+Product ratings
+Discount percentages
+Free-delivery promotional banner
+Recently viewed products
+Related products
+Newsletter signup
+Customer testimonials
+Loading animations
+Toast notifications
+Empty-cart state
+Empty-wishlist state
+Scroll animations
+17. Code Quality
+Write clean, well-organized and commented code.
+Requirements:
+
+Use semantic HTML5
+Use CSS variables
+Use reusable CSS classes
+Avoid unnecessary libraries
+Use vanilla JavaScript
+Make the code easy for another developer to understand
+Ensure buttons and navigation actually work
+Avoid broken links
+Make the UI accessible
+Optimize images and layouts for performance
+18. Important
+The final result should feel like a real professional e-commerce store, not a basic school project.
+Make Immaculate Babies look like a modern Nigerian online fashion and baby-products brand.
+Generate all necessary HTML, CSS, and JavaScript files and make sure they work together correctly.

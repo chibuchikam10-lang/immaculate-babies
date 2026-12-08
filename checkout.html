@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout | Immaculate Babies</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section">
+    <div class="container" id="checkoutPageWrapper">
+      <div class="section-header">
+        <div>
+          <h1 class="section-title">Checkout</h1>
+          <p class="section-subtitle">Complete your delivery details to place your order</p>
+        </div>
+      </div>
+
+      <form id="checkoutForm" class="checkout-layout" novalidate>
+        <div class="card-box">
+          <h3 style="margin-bottom:1.25rem;">1. Customer Information</h3>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="custName">Full Name *</label>
+              <input type="text" id="custName" required placeholder="e.g. Chidinma Adebayo">
+              <span class="error-msg">Please enter your full name.</span>
+            </div>
+            <div class="form-group">
+              <label for="custEmail">Email Address *</label>
+              <input type="email" id="custEmail" required placeholder="chidinma@example.com">
+              <span class="error-msg">Please enter a valid email address.</span>
+            </div>
+            <div class="form-group">
+              <label for="custPhone">Phone Number *</label>
+              <input type="tel" id="custPhone" required placeholder="+234 803 000 0000">
+              <span class="error-msg">Please enter a valid phone number.</span>
+            </div>
+          </div>
+
+          <h3 style="margin:1.5rem 0 1.25rem;">2. Delivery Information</h3>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="custAddress">Street Address *</label>
+              <input type="text" id="custAddress" required placeholder="House number, street name, estate">
+              <span class="error-msg">Please enter your street address.</span>
+            </div>
+            <div class="form-group">
+              <label for="custCity">City *</label>
+              <input type="text" id="custCity" required placeholder="e.g. Ikeja / Lekki / Wuse">
+              <span class="error-msg">Please enter your city.</span>
+            </div>
+            <div class="form-group">
+              <label for="custState">State *</label>
+              <select id="custState" required>
+                <option value="">Select State</option>
+                <option value="Lagos">Lagos</option>
+                <option value="FCT Abuja">FCT Abuja</option>
+                <option value="Rivers">Rivers</option>
+                <option value="Oyo">Oyo</option>
+                <option value="Anambra">Anambra</option>
+                <option value="Enugu">Enugu</option>
+                <option value="Kano">Kano</option>
+                <option value="Delta">Delta</option>
+                <option value="Ogun">Ogun</option>
+              </select>
+              <span class="error-msg">Please select a delivery state.</span>
+            </div>
+            <div class="form-group">
+              <label for="custCountry">Country</label>
+              <input type="text" id="custCountry" value="Nigeria" readonly>
+            </div>
+            <div class="form-group full">
+              <label for="custNotes">Delivery Instructions (Optional)</label>
+              <textarea id="custNotes" rows="3" placeholder="Landmark, gate code, or preferred delivery window..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-box">
+          <h3 style="margin-bottom:1rem;">Order Summary</h3>
+          <div id="checkoutSummaryItems"></div>
+
+          <div style="margin-top:1.25rem;">
+            <div class="summary-line"><span>Subtotal</span><strong id="checkoutSubtotal">₦0</strong></div>
+            <div class="summary-line"><span>Delivery Fee</span><strong id="checkoutDelivery">₦0</strong></div>
+            <div class="summary-total"><span>Total Payable</span><span id="checkoutTotal">₦0</span></div>
+          </div>
+
+          <p style="font-size:0.8rem; color:var(--text-muted); margin-top:1rem;">
+            Frontend Preview: Clicking "Place Order" simulates order submission without charging a real payment card.
+          </p>
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:1.25rem;">Place Order</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

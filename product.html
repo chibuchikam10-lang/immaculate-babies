@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Immaculate Babies</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div style="margin-bottom:1.5rem;">
+        <a href="shop.html" style="color:var(--text-secondary); font-size:0.9rem;">← Back to Shop</a>
+      </div>
+
+      <!-- Dynamic PDP Container -->
+      <div id="pdpContainer"></div>
+
+      <!-- Related Products -->
+      <section style="margin-top:4rem;">
+        <h2 class="section-title" style="font-size:2rem; margin-bottom:1.5rem;">Related Products</h2>
+        <div class="product-grid" id="relatedProductsGrid"></div>
+      </section>
+
+      <!-- Recently Viewed -->
+      <section id="recentlyViewedSection" style="margin-top:4rem; display:none;">
+        <h2 class="section-title" style="font-size:2rem; margin-bottom:1.5rem;">Recently Viewed</h2>
+        <div class="product-grid" id="recentlyViewedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
