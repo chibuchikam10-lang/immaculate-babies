@@ -197,8 +197,8 @@ function injectSharedChrome() {
               <ul class="footer-links">
                 <li>📍 117 Woji Road, Woji, Port Harcourt, Rivers</li>
                 <li>📞 +234 (0) 810 240 4737</li>
-                <li>✉️ hello@immaculatebabies.ng</li>
-                <li>🕒 Mon – Sat: 9:00 AM – 7:00 PM</li>
+                <li>✉️ nchioma97@yahoomail.com</li>
+                <li>🕒 Mon – Sat: 9:00 AM – 8:00 PM</li>
               </ul>
             </div>
           </div>
