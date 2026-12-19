@@ -1,5 +1,5 @@
 /* ==========================================================================
-   IMMACULATE BABIES - PRODUCT CATALOG DATA (32 PRODUCTS)
+   IMMACULATE CARE - PRODUCT CATALOG DATA (32 PRODUCTS)
    ========================================================================== */
 
 const PRODUCTS = [

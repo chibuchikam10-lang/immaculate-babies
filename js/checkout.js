@@ -1,5 +1,5 @@
 /* ==========================================================================
-   IMMACULATE BABIES - CHECKOUT VALIDATION & ORDER SIMULATION
+   IMMACULATE CARE - CHECKOUT VALIDATION & ORDER SIMULATION
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {

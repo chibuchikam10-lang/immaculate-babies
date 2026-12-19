@@ -41,7 +41,7 @@ function injectSharedChrome() {
           
           <a href="index.html" class="brand-logo">
             <span class="logo-mark">IB</span>
-            <span>Immaculate Babies</span>
+            <span>Immaculate Care</span>
           </a>
 
           <nav class="nav-links" aria-label="Primary Navigation">
@@ -109,7 +109,7 @@ function injectSharedChrome() {
         <div class="modal-dialog" style="max-width:440px;">
           <button class="modal-close" id="closeAccountModal" aria-label="Close Modal">✕</button>
           <h3 style="font-family:var(--font-serif); font-size:1.85rem; margin-bottom:0.5rem;">Welcome Back</h3>
-          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">Sign in to track your Immaculate Babies orders and saved items.</p>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.25rem;">Sign in to track your Immaculate Care orders and saved items.</p>
           <form id="accountLoginForm">
             <div class="form-group">
               <label>Email Address</label>
@@ -185,7 +185,7 @@ function injectSharedChrome() {
             <div>
               <h4 class="footer-heading">Customer Care</h4>
               <ul class="footer-links">
-                <li><a href="about.html">About Immaculate Babies</a></li>
+                <li><a href="about.html">About Immaculate Care</a></li>
                 <li><a href="contact.html">Contact Us & FAQs</a></li>
                 <li><a href="cart.html">Shopping Cart</a></li>
                 <li><a href="wishlist.html">My Wishlist</a></li>
@@ -195,15 +195,15 @@ function injectSharedChrome() {
             <div>
               <h4 class="footer-heading">Visit & Contact</h4>
               <ul class="footer-links">
-                <li>📍 14 Admiralty Way, Lekki Phase 1, Lagos</li>
-                <li>📞 +234 (0) 800 466 2285</li>
+                <li>📍 117 Woji Road, Woji, Port Harcourt, Rivers</li>
+                <li>📞 +234 (0) 810 240 4737</li>
                 <li>✉️ hello@immaculatebabies.ng</li>
                 <li>🕒 Mon – Sat: 9:00 AM – 7:00 PM</li>
               </ul>
             </div>
           </div>
           <div class="footer-bottom">
-            <p>&copy; ${new Date().getFullYear()} Immaculate Babies Nigeria. All rights reserved.</p>
+            <p>&copy; ${new Date().getFullYear()} Immaculate Care Nigeria. All rights reserved.</p>
             <p>Pay on Delivery • Bank Transfer • Card Payments</p>
           </div>
         </div>

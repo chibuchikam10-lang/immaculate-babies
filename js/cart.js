@@ -1,5 +1,5 @@
 /* ==========================================================================
-   IMMACULATE BABIES - CART, WISHLIST & LOCALSTORAGE STATE MANAGER
+   IMMACULATE CARE - CART, WISHLIST & LOCALSTORAGE STATE MANAGER
    ========================================================================== */
 
 const STORAGE_KEYS = {
